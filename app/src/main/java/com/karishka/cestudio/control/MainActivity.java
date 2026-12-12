@@ -106,7 +106,7 @@ public class MainActivity extends Activity {
         pinInput.setHint("PIN из бота (/admin)");
         pinInput.setTextSize(14);
         pinInput.setInputType(
-                InputType.TYPE_CLASS_NUMBER | InputType.TYPE_NUMBER_VARIATION_PASSWORD);
+                InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_VARIATION_PASSWORD);
         pinInput.setSingleLine(true);
         root.addView(pinInput);
 
