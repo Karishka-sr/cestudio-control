@@ -39,10 +39,12 @@ jobs:
           path: cestudio-control.apk
       - uses: softprops/action-gh-release@v2
         with:
-          tag_name: v1.1.0
-          name: CeStudio Control 1.1
+          tag_name: v1.2.0
+          name: CeStudio Control 1.2
           body: |
             Android-приложение «Управление сервером» для CeStudio.
             Только для владельца: нужен длинный PIN, который бот присылает по /admin.
             Две кнопки: Включить / Выключить.
+            Сервер переехал на Cloudflare Workers: URL по умолчанию
+            https://cestudio-control.cesstudio.workers.dev (бесплатно, 24/7).
           files: cestudio-control.apk

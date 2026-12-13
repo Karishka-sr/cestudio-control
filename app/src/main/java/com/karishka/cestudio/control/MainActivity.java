@@ -32,7 +32,7 @@ import java.util.concurrent.Executors;
 
 public class MainActivity extends Activity {
     private static final String DEFAULT_URL =
-            "https://work-1-xujhdzjbqxwjhvpo.prod-runtime.all-hands.dev";
+            "https://cestudio-control.cesstudio.workers.dev";
 
     private EditText urlInput;
     private EditText pinInput;
